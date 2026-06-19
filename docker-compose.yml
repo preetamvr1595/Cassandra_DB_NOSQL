@@ -1,0 +1,21 @@
+services:
+
+  cassandra:
+    image: cassandra:latest
+    container_name: smart_city_cassandra
+    ports:
+      - "9042:9042"
+    volumes:
+      - cassandra_data:/var/lib/cassandra
+
+  mongodb:
+    image: mongo:latest
+    container_name: smart_city_mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+
+volumes:
+  cassandra_data:
+  mongodb_data:

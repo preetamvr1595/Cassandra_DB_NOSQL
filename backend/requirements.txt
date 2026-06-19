@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+cassandra-driver
+pymongo
+pandas
+numpy
+python-dotenv
+Faker
+pydantic
+reportlab
